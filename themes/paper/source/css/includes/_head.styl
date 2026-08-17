@@ -1,7 +1,9 @@
 .head
   padding: 8rem 0
   text-align: center
-  font-family: 'Abril Fatface', cursive, 'Alata', 'Noto Sans TC'
+  // 上游主题后来把站点标题改成了装饰体 Abril Fatface，与正文和文章标题不一致。
+  // 改回主题通用字体栈（Noto Serif SC ...），保持与旧站一致。
+  font-family: $font-family
   position: relative
 
 .head__inner

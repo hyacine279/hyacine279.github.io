@@ -11,7 +11,7 @@ stylesheets:
 
 stylesheets_preload:
 - https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.18.5/styles/github.min.css # for highlight
-- https://fonts.googleapis.com/css?family=Abril+Fatface&display=swap # for font
+# Abril Fatface 已不再使用（站点标题改回 Noto Serif SC），故移除该字体的预加载
 
 # scripts loaded in the end of the body
 scripts_defer:
