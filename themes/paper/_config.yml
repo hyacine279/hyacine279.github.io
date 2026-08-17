@@ -11,7 +11,12 @@ stylesheets:
 
 stylesheets_preload:
 - https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.18.5/styles/github.min.css # for highlight
-# Abril Fatface 已不再使用（站点标题改回 Noto Serif SC），故移除该字体的预加载
+# 全站正文字体 Noto Serif SC。
+# 旧站用的是 fonts.googleapis.com，但字体文件在 fonts.gstatic.com 上，
+# 该域名在国内不可达 —— 实测 document.fonts 里 loaded:0 / error:22，
+# 也就是这个字体四年来在国内其实从未真正渲染过，一直在退化到系统字体。
+# 改用国内镜像：CSS 走 fonts.loli.net，字体文件自动重写到 gstatic.loli.net。
+- https://fonts.loli.net/css2?family=Noto+Serif+SC:wght@500;600;700;900&display=swap # for font
 
 # scripts loaded in the end of the body
 scripts_defer:
