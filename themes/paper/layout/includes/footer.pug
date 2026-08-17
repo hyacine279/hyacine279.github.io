@@ -1,0 +1,18 @@
+.footer
+  //- 不蒜子访问量统计（原站的手工定制，见文章《Hexo搭坑笔记》）
+  script(async='' src='//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js')
+  span#busuanzi_container_site_pv
+    | 本站总访问量
+    span#busuanzi_value_site_pv
+    | 次
+  span.post-meta-divider |
+  span#busuanzi_container_site_uv
+    | 本站访客数
+    span#busuanzi_value_site_uv
+    | 人
+  span ©️2019-#{new Date().getFullYear()} #{config.author} / Designed By&nbsp;
+    strong
+      a(href='https://github.com/random-yang') RandomYang
+    |  / Powered By&nbsp;
+  strong
+    a(href='https://hexo.io') hexo

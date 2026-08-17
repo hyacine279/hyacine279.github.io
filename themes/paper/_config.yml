@@ -1,0 +1,57 @@
+
+# html lang
+language: zh
+
+# main menu navigation
+menu:
+  Home: /
+
+# stylesheets loaded in the <head>
+stylesheets:
+
+stylesheets_preload:
+- https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.18.5/styles/github.min.css # for highlight
+- https://fonts.googleapis.com/css?family=Abril+Fatface&display=swap # for font
+
+# scripts loaded in the end of the body
+scripts_defer:
+- https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.18.5/highlight.min.js # for highlight
+- /js/paper.js # for basic script
+
+
+social:
+  Github: https://github.com/hyacine279
+  # 原站这里写的是 hyaicnechen@gmail.com（ai 写反了），按 git 全局配置的地址修正
+  Mail: mailto:hyacinechen@gmail.com
+
+# Uncomment to disable sidebar
+# toc: false
+# link: false
+# archives: false
+categories: false
+# tags: false
+
+# theme color
+main_color: default # forest | grass | sky | sun | sea
+
+# google Analytics
+# 原站这里一直是占位符 xx-xxxxxxx-xx，等于没有统计。留空则不输出 gtag 脚本。
+google_analytics_id:
+
+# comment module
+comment:
+  enable: true
+  type: valine # valine | utterances
+
+  # valine 需要的参数
+  appId: Xh5RPaStIjlCnej7JyDMaILP-gzGzoHsz
+  appKey: q3q8BoxFbwojOTjSjY38IQHk
+  placeholder: say something
+  notify: true
+  verify: true
+  avatar: mp
+
+  # utterances (https://utteranc.es/) 需要的参数
+  repo: your-repo-name
+  issue_term: your-issue-term
+  theme: your-comment-theme
